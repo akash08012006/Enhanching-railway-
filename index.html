@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Railway Local — Demo</title>
+  <style>
+    body{font-family:Arial;padding:1rem}
+    button{margin:0.5rem 0}
+    pre{background:#f4f4f4;padding:1rem;white-space:pre-wrap}
+  </style>
+</head>
+<body>
+  <h1>Railway Local — Demo</h1>
+  <p>Click "Run" to call the local server (/api/health). Click "Show users" to list all users.</p>
+  <button id="runBtn">Run</button>
+  <button id="showUsersBtn">Show users</button>
+
+  <h2>Output</h2>
+  <pre id="out">No output yet</pre>
+
+  <h2>Users</h2>
+  <div id="usersContainer">
+    <p id="usersNote">No users loaded</p>
+    <ul id="users"></ul>
+  </div>
+
+  <h2>Health Check</h2>
+  <button id="healthBtn">Check /api/health</button>
+  <button id="usersBtn">Show users (/api/users)</button>
+
+  <script src="./app.js"></script>
+</body>
+</html>
